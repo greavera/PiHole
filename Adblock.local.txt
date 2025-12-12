@@ -1,0 +1,102 @@
+# Pi-hole Custom Blocklist for xbato.com
+# Blocks ads and ad-tech domains observed on xbato.com
+
+# Google Advertising Network
+doubleclick.net
+ad.doubleclick.net
+googlesyndication.com
+pagead2.googlesyndication.com
+googletagservices.com
+googletagmanager.com
+googleads.g.doubleclick.net
+securepubads.g.doubleclick.net
+g.doubleclick.net
+adservice.google.com
+adservice.google.com.hk
+
+# Criteo
+criteo.com
+bidder.criteo.com
+rtax.criteo.com
+sslwidget.criteo.com
+static.criteo.com
+
+# AppNexus / Xandr / Microsoft
+adnxs.com
+ib.adnxs.com
+secure.adnxs.com
+prebid.adnxs.com
+
+# AnonymousAds
+anonymousads.com
+static.anonymousads.com
+
+# Next Millennium Media
+nextmillen.com
+ads.nextmillen.com
+
+# The Trade Desk
+adsrvr.org
+match.adsrvr.org
+insight.adsrvr.org
+
+# OneTag
+onetag-sys.com
+onetag.io
+
+# Teads
+teads.tv
+cdn.teads.tv
+match.teads.tv
+
+# Adform
+adform.net
+track.adform.net
+cm.adform.net
+
+# RTB House
+creativecdn.com
+sync.rtbhouse.com
+dsp.rtbhouse.com
+
+# PubMatic
+pubmatic.com
+track.pubmatic.com
+image8.pubmatic.com
+
+# Magnite (Rubicon/SpotX)
+rubiconproject.com
+pixel.rubiconproject.com
+fastlane.rubiconproject.com
+
+spotx.tv
+api.spotxchange.com
+
+# Taboola
+taboola.com
+cdn.taboola.com
+trc.taboola.com
+
+# OpenX
+openx.net
+d.openx.net
+
+# SMART AdServer
+smartadserver.com
+ads.smartadserver.com
+
+# RhythmOne / Burst Media
+1rx.io
+tag.1rx.io
+
+# Rise Code
+risecodes.com
+
+# Improve Digital
+360yield.com
+ad.360yield.com
+
+# Optional Analytics / Tracking
+google-analytics.com
+ssl.google-analytics.com
+stats.g.doubleclick.net
